@@ -1,0 +1,14 @@
+# STM32CubeIDE build files
+/Debug/
+/Release/
+/*/Debug/
+/*/Release/
+/*/build/
+
+# Compiled object files
+*.o
+*.elf
+
+# IDE/launch configs
+*.launch
+*.log
